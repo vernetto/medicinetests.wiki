@@ -19,4 +19,8 @@ Teoremi Euclide Triangoli Rettangoli:
 
 2 : altezza² = proiezione_cateto1 x proiezione_cateto2
 
+Teorema Pitagora Triangoli Rettangoli:
 
+cateto1² + cateto2² = ipotenusa²
+ 
+Area Rettangolo Rettangolo = altezza x ipotenusa / 2 = sqrt(proiezione_cateto1 * proiezione_cateto2) * sqrt(proiezione_cateto1² + proiezione_cateto2² ) 
