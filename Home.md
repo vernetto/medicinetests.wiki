@@ -24,3 +24,6 @@ Teorema Pitagora Triangoli Rettangoli:
 cateto1² + cateto2² = ipotenusa²
  
 Area Rettangolo Rettangolo = altezza x ipotenusa / 2 = sqrt(proiezione_cateto1 * proiezione_cateto2) * sqrt(proiezione_cateto1² + proiezione_cateto2² ) 
+
+altre formule sui triangoli https://www.youmath.it/formulari/formulari-di-geometria-piana/407-tutte-le-formule-sul-triangolo-rettangolo.html
+
