@@ -13,4 +13,10 @@ https://www.studenti.it/test/test-medicina-2017-domande-fisica-matematica.html
 
 1 Newton = 1 Kg x 1 Meter/s
 
-Teorema Euclide 1 : cateto² = proiezione x ipotenusa
+Teoremi Euclide Triangoli Rettangoli:
+
+1 : cateto² = proiezione_cateto x ipotenusa
+
+2 : altezza² = proiezione_cateto1 x proiezione_cateto2
+
+
