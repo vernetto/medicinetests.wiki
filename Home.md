@@ -1,5 +1,8 @@
 Welcome to the medicinetests wiki!
 
+Bando Online per Bologna, con programma dei tests http://www.medicina.unibo.it/it/motore-bandi/2018/bando-per-l2019ammissione-ai-corsi-di-laurea-a-ciclo-unico-a-numero-programmato-a-livello-nazionale-in-medicina-e-chirurgia-e-odontoiatria-e-protesi-dentaria-anno-accademico-2018-2019
+
+
 Online tests:
 
 https://www.studenti.it/simulazione-test-medicina.html
